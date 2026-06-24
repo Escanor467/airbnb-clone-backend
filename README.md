@@ -76,4 +76,6 @@ Uploaded images are stored locally in `backend/uploads/` and served at `/uploads
 
 Listings search supports query params: `city`, `checkIn`, `checkOut`, `guests`.
 
-Thank you for reviewing my project. I am open to collaboration. 
+---
+
+#### Thank you for reviewing my project. I am open to collaboration. 
