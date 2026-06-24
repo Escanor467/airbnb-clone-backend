@@ -75,3 +75,5 @@ Uploaded images are stored locally in `backend/uploads/` and served at `/uploads
 | GET    | `/api/bookings/me` | Get current user's bookings (JWT)   |
 
 Listings search supports query params: `city`, `checkIn`, `checkOut`, `guests`.
+
+Thank you for reviewing my project. I am open to collaboration. 
